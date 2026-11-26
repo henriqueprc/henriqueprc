@@ -9,12 +9,7 @@ todos os dias.
 
 ## 🚀 Tecnologias e ferramentas
 
-- HTML
-- CSS
-- JavaScript
-- Python
-- Git e GitHub
-- VS Code
+- HTML - CSS - JavaScript - Python - Git e GitHub - VS Code
 
 ## 🧠 Atualmente estudando
 
@@ -25,8 +20,8 @@ todos os dias.
 
 ## 📫 Contato
 
-- GitHub: https://github.com/SEU-USUARIO
-- E-mail: seuemail@gmail.com
+- GitHub: https://github.com/henriqueprc
+- E-mail: henriquepascoalmaior@gmail.com
 
 ---
 ⭐ Obrigado por visitar meu perfil!
