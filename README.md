@@ -1,16 +1,32 @@
-## Hi there 👋
+# Olá! Eu sou Henrique 👋
 
-<!--
-**henriqueprc/henriqueprc** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 💻 Estudante de Análise e Desenvolvimento de Sistemas
 
-Here are some ideas to get you started:
+Sou apaixonado por tecnologia e desenvolvimento web.
+Atualmente estou construindo meus conhecimentos em
+programação, criando projetos e aprendendo algo novo
+todos os dias.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Tecnologias e ferramentas
+
+- HTML
+- CSS
+- JavaScript
+- Python
+- Git e GitHub
+- VS Code
+
+## 🧠 Atualmente estudando
+
+- Lógica de Programação
+- Desenvolvimento Web
+- Algoritmos
+- Análise e Desenvolvimento de Sistemas
+
+## 📫 Contato
+
+- GitHub: https://github.com/SEU-USUARIO
+- E-mail: seuemail@gmail.com
+
+---
+⭐ Obrigado por visitar meu perfil!
